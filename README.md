@@ -1,7 +1,3 @@
-<p align="center">
-  <img style="width:90%; height:auto" alt="Coding" src="./assets/coding.png"/>
-</p>
-
 <h1 align="center">
   Hola 👋 Soy Yordan Cisterna
 </h1>
